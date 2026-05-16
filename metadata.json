@@ -1,0 +1,8 @@
+{
+  "name": "Fitness Track Gym",
+  "description": "Modern, premium fitness website for Fitness Track Gym in Vadodara, featuring high-end design, BMI calculator, and transformation tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
